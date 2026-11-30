@@ -1,0 +1,1201 @@
+emp_id,department,job_level,age,tenure_years,monthly_salary_egp,overtime,satisfaction,left_company
+E1000,Customer Support,Mid,32,3.0,18520,No,4,0
+E1001,Operations,Junior,29,2.2,8220,No,3,0
+E1002,HR,Junior,38,4.6,9910,Yes,4,0
+E1003,Engineering,Junior,43,4.8,7910,No,3,0
+E1004,Operations,Mid,30,2.9,15480,No,4,0
+E1005,Customer Support,Junior,38,6.5,8340,No,3,0
+E1006,Customer Support,Junior,35,0.4,8370,Yes,3,0
+E1007,Operations,Junior,25,1.2,10690,Yes,4,0
+E1008,Customer Support,Mid,26,4.2,18340,Yes,3,0
+E1009,Operations,Mid,35,1.1,13010,Yes,3,0
+E1010,Customer Support,Junior,21,1.2,8590,No,4,0
+E1011,Finance,Junior,30,1.6,7370,No,2,0
+E1012,Engineering,Mid,37,2.7,17440,No,3,0
+E1013,Sales,Junior,23,2.6,9990,Yes,4,1
+E1014,Customer Support,Mid,31,3.5,16320,Yes,2,1
+E1015,Engineering,Senior,23,3.4,20410,No,2,0
+E1016,Operations,Mid,34,1.9,15320,Yes,5,0
+E1017,Operations,Junior,28,1.5,8540,No,3,0
+E1018,Finance,Junior,37,1.4,8420,No,4,0
+E1019,Operations,Mid,28,4.9,15030,No,4,0
+E1020,Engineering,Manager,34,4.9,39540,No,3,0
+E1021,Operations,Mid,28,2.5,17210,No,4,0
+E1022,Sales,Senior,32,1.7,25360,Yes,3,1
+E1023,Operations,Junior,28,6.3,10390,No,4,0
+E1024,Customer Support,Manager,38,5.7,36940,Yes,4,0
+E1025,Customer Support,Mid,37,4.4,14870,No,5,0
+E1026,Finance,Senior,33,5.9,25460,No,3,0
+E1027,Engineering,Manager,26,2.5,36820,Yes,2,0
+E1028,Customer Support,Mid,42,2.4,15260,No,3,0
+E1029,Customer Support,Senior,40,5.1,28560,Yes,1,1
+E1030,Operations,Junior,34,1.1,10210,No,4,0
+E1031,Engineering,Senior,32,5.1,24680,Yes,3,0
+E1032,Customer Support,Junior,21,0.9,8830,No,3,0
+E1033,HR,Junior,35,0.4,9710,Yes,3,0
+E1034,Operations,Junior,35,5.6,9960,No,2,0
+E1035,Engineering,Mid,28,2.5,14700,Yes,3,0
+E1036,Engineering,Mid,30,2.5,13440,No,5,0
+E1037,Customer Support,Junior,33,1.8,6900,No,4,0
+E1038,Finance,Mid,35,2.4,18510,Yes,3,0
+E1039,Operations,Junior,26,3.6,9180,No,4,0
+E1040,Engineering,Manager,25,1.4,35790,No,5,0
+E1041,Sales,Senior,37,2.3,27080,No,2,0
+E1042,Engineering,Mid,42,10.1,18370,No,5,0
+E1043,Operations,Junior,44,9.7,7980,No,3,0
+E1044,Sales,Mid,24,2.8,18160,No,2,0
+E1045,Sales,Manager,35,1.8,42200,No,4,0
+E1046,Sales,Mid,27,2.2,17210,No,4,0
+E1047,Finance,Senior,35,2.7,23210,No,2,0
+E1048,Sales,Mid,39,1.7,14980,No,4,0
+E1049,Engineering,Manager,34,1.5,38850,No,3,0
+E1050,Engineering,Junior,21,4.3,9380,No,4,0
+E1051,Customer Support,Senior,29,4.0,24320,No,3,0
+E1052,Engineering,Junior,29,3.0,10110,No,3,0
+E1053,HR,Junior,35,3.9,9740,No,2,0
+E1054,Sales,Junior,22,0.2,8300,No,3,0
+E1055,Finance,Junior,38,4.4,7350,Yes,2,0
+E1056,Customer Support,Senior,27,2.9,23900,No,4,0
+E1057,Sales,Mid,36,0.7,15020,No,3,0
+E1058,Customer Support,Mid,21,2.8,12960,No,2,1
+E1059,Sales,Senior,50,8.8,21270,No,2,0
+E1060,Finance,Junior,33,2.2,7490,No,4,0
+E1061,Sales,Mid,30,6.4,14630,Yes,4,0
+E1062,Sales,Mid,29,2.6,11810,No,2,1
+E1063,Sales,Mid,36,5.5,16660,No,3,0
+E1064,Customer Support,Junior,28,7.6,8710,Yes,4,0
+E1065,HR,Senior,30,1.8,24560,No,5,0
+E1066,Finance,Junior,32,3.8,11430,No,5,0
+E1067,Finance,Junior,39,1.5,9210,No,3,0
+E1068,Operations,Junior,27,4.1,7340,No,4,0
+E1069,Engineering,Mid,27,1.5,17160,No,4,0
+E1070,Engineering,Mid,25,1.0,14890,No,3,0
+E1071,Customer Support,Mid,26,3.2,12350,Yes,2,0
+E1072,Engineering,Manager,25,4.3,29910,No,3,1
+E1073,HR,Mid,32,3.4,14680,No,5,0
+E1074,Operations,Junior,34,5.9,8560,Yes,2,1
+E1075,Customer Support,Senior,24,2.1,28330,No,2,0
+E1076,Customer Support,Junior,41,10.5,8100,Yes,3,1
+E1077,Customer Support,Junior,37,4.0,9570,No,3,1
+E1078,Operations,Senior,31,10.1,25210,No,4,0
+E1079,Customer Support,Junior,28,9.8,7950,No,2,0
+E1080,Engineering,Manager,30,8.0,37960,No,3,0
+E1081,Engineering,Junior,29,4.7,8810,Yes,3,0
+E1082,Engineering,Junior,21,1.5,8810,No,4,0
+E1083,Sales,Junior,34,8.5,9010,Yes,5,0
+E1084,Customer Support,Mid,28,0.2,16910,Yes,1,1
+E1085,Engineering,Senior,35,1.2,25400,No,2,0
+E1086,Sales,Junior,38,5.3,11350,Yes,3,0
+E1087,Finance,Junior,30,2.5,8870,Yes,3,0
+E1088,Sales,Senior,32,1.5,21760,Yes,3,0
+E1089,Operations,Mid,35,2.9,16380,No,5,0
+E1090,Finance,Mid,31,2.7,11320,No,2,1
+E1091,Engineering,Mid,31,1.9,18470,No,2,0
+E1092,Sales,Mid,31,1.9,19460,Yes,4,0
+E1093,Engineering,Junior,39,3.5,10800,No,5,0
+E1094,Operations,Junior,33,4.6,9790,No,3,0
+E1095,Operations,Mid,30,2.1,14850,No,4,1
+E1096,Sales,Junior,40,2.6,9840,No,4,0
+E1097,Sales,Junior,29,4.1,8270,No,3,0
+E1098,Customer Support,Mid,33,1.1,16040,No,2,1
+E1099,Engineering,Manager,33,5.0,37320,Yes,3,0
+E1100,Engineering,Mid,35,4.6,16440,Yes,5,0
+E1101,HR,Junior,36,1.4,7890,No,3,0
+E1102,Operations,Mid,28,1.2,15950,Yes,3,0
+E1103,Sales,Mid,35,2.8,14600,Yes,4,0
+E1104,Engineering,Mid,21,1.0,13490,No,3,1
+E1105,Operations,Mid,35,0.3,13860,No,3,0
+E1106,Operations,Junior,29,3.1,9260,Yes,2,1
+E1107,Sales,Senior,30,8.1,25450,No,2,0
+E1108,Operations,Mid,37,6.9,9110,No,4,0
+E1109,Sales,Junior,37,3.9,8370,No,2,0
+E1110,Customer Support,Mid,22,8.5,17980,No,2,0
+E1111,Operations,Junior,30,1.9,11150,No,3,0
+E1112,Finance,Mid,35,1.7,15910,No,3,0
+E1113,Engineering,Mid,23,1.8,14730,No,2,0
+E1114,Engineering,Mid,25,1.2,13790,Yes,2,1
+E1115,Operations,Junior,26,1.2,11080,No,3,0
+E1116,Sales,Junior,34,3.0,8970,No,5,0
+E1117,Finance,Junior,33,3.7,9930,No,3,0
+E1118,Sales,Junior,29,3.6,7390,Yes,2,0
+E1119,Operations,Mid,32,5.1,13710,No,3,0
+E1120,Customer Support,Junior,34,3.1,10820,Yes,2,1
+E1121,Operations,Senior,33,10.4,26450,Yes,3,0
+E1122,Operations,Mid,27,2.6,15430,No,2,0
+E1123,Finance,Junior,40,2.6,7240,Yes,2,1
+E1124,Operations,Junior,38,3.9,9560,Yes,4,0
+E1125,Operations,Junior,36,3.5,9640,No,4,0
+E1126,Operations,Junior,24,2.8,10330,No,5,0
+E1127,Finance,Junior,32,5.5,7550,Yes,3,0
+E1128,Sales,Junior,26,4.7,7740,No,3,0
+E1129,Operations,Junior,27,2.2,9100,No,4,0
+E1130,Customer Support,Senior,26,6.6,24050,Yes,3,1
+E1131,Finance,Mid,37,2.2,14430,No,3,0
+E1132,Engineering,Mid,39,2.6,13960,No,2,0
+E1133,Operations,Senior,40,2.7,21000,No,3,0
+E1134,Sales,Mid,37,5.1,14960,Yes,3,0
+E1135,Customer Support,Mid,36,2.1,12820,No,4,0
+E1136,Customer Support,Junior,36,3.4,8540,No,4,0
+E1137,Customer Support,Mid,30,4.6,16110,Yes,4,0
+E1138,Engineering,Mid,31,1.2,13360,Yes,2,1
+E1139,Engineering,Senior,21,3.1,23200,No,1,0
+E1140,Operations,Senior,38,0.3,30320,No,2,0
+E1141,Customer Support,Mid,28,1.4,12640,No,2,1
+E1142,Engineering,Mid,30,1.7,13970,No,4,0
+E1143,Operations,Junior,28,1.9,9190,No,2,0
+E1144,Operations,Senior,28,2.6,28030,No,4,0
+E1145,Operations,Mid,36,2.5,16480,No,3,0
+E1146,Finance,Manager,35,3.3,41940,Yes,1,0
+E1147,HR,Junior,25,13.2,9950,No,3,0
+E1148,Sales,Junior,41,5.2,8210,Yes,3,0
+E1149,Customer Support,Mid,31,4.8,13970,Yes,5,0
+E1150,HR,Junior,28,6.7,8920,No,4,0
+E1151,Customer Support,Manager,24,1.0,36980,Yes,3,0
+E1152,Sales,Junior,36,3.2,10300,No,3,0
+E1153,Sales,Senior,36,2.7,22770,Yes,5,0
+E1154,Finance,Senior,38,1.8,25050,Yes,3,1
+E1155,Customer Support,Mid,21,2.3,16640,Yes,3,0
+E1156,Operations,Mid,31,4.5,11910,No,4,0
+E1157,Sales,Mid,25,2.2,15590,Yes,1,0
+E1158,Operations,Senior,38,6.6,24210,No,1,0
+E1159,Customer Support,Senior,40,8.6,22820,Yes,2,0
+E1160,Customer Support,Mid,27,1.7,14020,Yes,1,1
+E1161,Operations,Junior,21,2.2,6450,No,4,0
+E1162,Sales,Senior,31,6.9,19390,Yes,2,0
+E1163,Engineering,Junior,37,8.4,8920,No,5,0
+E1164,Operations,Mid,30,0.6,13610,No,3,0
+E1165,Customer Support,Junior,21,3.4,10170,No,5,0
+E1166,Engineering,Junior,36,1.6,7910,No,5,0
+E1167,Operations,Junior,28,2.5,8010,No,5,0
+E1168,Operations,Mid,41,1.5,16740,No,5,0
+E1169,Operations,Mid,43,3.8,14830,No,4,0
+E1170,Finance,Junior,23,5.0,9980,Yes,2,0
+E1171,Customer Support,Senior,38,6.0,21710,Yes,3,0
+E1172,Engineering,Senior,28,1.0,20860,No,3,0
+E1173,Operations,Mid,31,4.6,17270,No,2,0
+E1174,Customer Support,Mid,38,5.9,16440,No,4,0
+E1175,Operations,Senior,31,11.1,20360,Yes,3,0
+E1176,Sales,Junior,33,1.5,8000,Yes,2,1
+E1177,Sales,Mid,25,3.9,19260,Yes,2,1
+E1178,Operations,Mid,41,2.4,15420,No,2,0
+E1179,Customer Support,Mid,43,3.8,19700,Yes,3,0
+E1180,Operations,Junior,45,1.3,9180,No,3,0
+E1181,HR,Junior,38,3.1,9000,No,4,0
+E1182,Sales,Junior,29,7.7,9590,No,4,1
+E1183,Customer Support,Mid,35,1.0,17710,No,4,0
+E1184,Finance,Senior,25,0.2,24110,No,3,0
+E1185,Sales,Mid,25,0.9,14620,No,4,0
+E1186,Sales,Manager,30,9.8,34970,No,4,1
+E1187,Operations,Junior,33,1.0,8650,No,3,0
+E1188,Sales,Mid,32,3.7,15800,Yes,2,0
+E1189,Finance,Junior,38,2.3,10720,Yes,3,0
+E1190,Engineering,Manager,29,2.0,38630,No,4,0
+E1191,Engineering,Junior,34,6.0,8360,No,4,0
+E1192,Operations,Junior,23,5.5,8740,No,3,0
+E1193,Customer Support,Senior,36,3.5,21880,Yes,2,1
+E1194,Sales,Senior,28,4.7,23920,No,3,0
+E1195,Finance,Manager,30,7.1,29510,No,4,0
+E1196,Engineering,Mid,35,2.0,16560,No,1,0
+E1197,Customer Support,Junior,32,4.7,9210,Yes,2,0
+E1198,Customer Support,Manager,24,5.1,34040,Yes,3,0
+E1199,Engineering,Mid,37,4.2,14880,No,4,0
+E1200,Engineering,Senior,23,3.0,23870,No,2,0
+E1201,Operations,Junior,30,5.0,9200,No,3,0
+E1202,Sales,Senior,32,5.7,24290,No,3,0
+E1203,Finance,Senior,34,3.1,26980,No,4,0
+E1204,Customer Support,Manager,32,9.3,39680,Yes,1,0
+E1205,Engineering,Junior,34,7.1,6690,No,4,0
+E1206,Customer Support,Mid,42,2.9,15510,Yes,3,0
+E1207,Operations,Mid,27,7.0,19220,No,3,0
+E1208,Operations,Junior,38,3.3,8300,No,3,0
+E1209,Customer Support,Senior,25,1.0,25160,Yes,3,0
+E1210,Customer Support,Manager,29,3.8,34030,No,3,1
+E1211,Engineering,Mid,26,7.7,11920,Yes,4,0
+E1212,Engineering,Mid,22,8.8,17310,No,4,0
+E1213,Operations,Junior,41,4.8,9830,Yes,3,0
+E1214,Sales,Junior,33,3.4,6480,No,4,0
+E1215,Operations,Junior,37,2.9,8700,Yes,4,1
+E1216,Customer Support,Junior,28,1.2,9600,No,3,0
+E1217,Engineering,Senior,32,3.2,25890,Yes,2,0
+E1218,Customer Support,Senior,39,3.4,19550,No,2,0
+E1219,Sales,Junior,33,15.0,9790,Yes,4,0
+E1220,Finance,Mid,27,4.9,15270,No,5,0
+E1221,Engineering,Manager,27,3.6,29570,No,2,0
+E1222,Customer Support,Mid,30,3.0,14480,No,3,0
+E1223,Operations,Mid,45,4.4,16230,No,5,0
+E1224,Engineering,Senior,42,4.1,26980,No,4,0
+E1225,Operations,Senior,25,0.7,23460,No,3,0
+E1226,Finance,Mid,32,6.0,17650,Yes,1,0
+E1227,Sales,Senior,33,1.2,24020,Yes,3,0
+E1228,Finance,Junior,35,6.0,9430,Yes,2,1
+E1229,Customer Support,Junior,21,2.3,9940,Yes,4,0
+E1230,Operations,Junior,34,3.0,7920,No,2,0
+E1231,Operations,Senior,35,1.3,24270,No,3,0
+E1232,Operations,Junior,28,2.4,7690,No,5,0
+E1233,Customer Support,Senior,35,3.8,19330,Yes,5,0
+E1234,Sales,Mid,40,2.9,13750,No,3,0
+E1235,Customer Support,Junior,31,1.8,8140,Yes,2,0
+E1236,Sales,Junior,34,5.2,8910,No,3,0
+E1237,Sales,Senior,38,3.5,25650,Yes,3,1
+E1238,Customer Support,Senior,31,1.5,23770,Yes,3,1
+E1239,Sales,Mid,31,7.0,13700,Yes,3,0
+E1240,Engineering,Senior,34,5.3,24700,Yes,2,0
+E1241,Engineering,Senior,23,1.3,21060,Yes,2,1
+E1242,Customer Support,Mid,21,1.0,14940,No,4,0
+E1243,Finance,Junior,35,1.9,10370,No,4,0
+E1244,Customer Support,Junior,32,4.7,8860,No,3,0
+E1245,Finance,Junior,33,2.7,6590,No,4,0
+E1246,Operations,Mid,32,1.8,10270,Yes,4,0
+E1247,Customer Support,Junior,40,1.1,10000,No,4,0
+E1248,Sales,Mid,38,1.5,16310,No,3,0
+E1249,Finance,Mid,35,2.6,14920,No,5,0
+E1250,Sales,Senior,39,1.1,27350,Yes,3,0
+E1251,Sales,Junior,28,4.0,9490,No,3,0
+E1252,Operations,Senior,24,6.0,25780,No,5,0
+E1253,Engineering,Mid,36,15.0,13330,No,2,0
+E1254,Sales,Junior,21,3.0,10380,Yes,3,0
+E1255,Operations,Mid,26,1.9,18680,No,4,0
+E1256,Engineering,Mid,21,4.3,18050,No,3,0
+E1257,Operations,Manager,28,3.7,37040,No,5,0
+E1258,Operations,Senior,35,1.3,25240,No,1,0
+E1259,HR,Senior,29,1.5,27820,No,5,0
+E1260,Sales,Junior,25,3.2,8700,Yes,3,0
+E1261,Operations,Manager,29,1.1,40550,No,4,0
+E1262,Operations,Junior,27,3.1,8240,No,4,1
+E1263,Operations,Mid,41,1.1,17820,No,3,0
+E1264,Sales,Senior,37,3.4,28200,Yes,2,0
+E1265,Customer Support,Junior,30,3.8,10780,No,3,0
+E1266,Engineering,Mid,38,2.7,16150,Yes,3,0
+E1267,Operations,Senior,35,1.2,20750,No,2,1
+E1268,Customer Support,Junior,34,0.9,9450,Yes,3,0
+E1269,Sales,Junior,29,0.2,9410,No,4,0
+E1270,Sales,Mid,38,4.0,14850,No,3,0
+E1271,Sales,Junior,33,1.2,9050,Yes,3,1
+E1272,Sales,Senior,30,2.3,30640,No,3,0
+E1273,Sales,Junior,31,1.9,9580,No,4,0
+E1274,Engineering,Mid,28,7.2,17260,No,5,0
+E1275,Finance,Mid,23,9.8,16330,No,3,1
+E1276,Operations,Junior,27,2.7,8430,Yes,3,0
+E1277,Customer Support,Mid,35,1.7,15920,Yes,3,0
+E1278,HR,Mid,31,6.7,14720,No,4,0
+E1279,Customer Support,Mid,41,1.4,16960,No,2,1
+E1280,HR,Senior,31,2.2,21900,No,3,0
+E1281,Engineering,Mid,26,5.7,12970,No,4,0
+E1282,Sales,Mid,36,2.6,15150,No,4,0
+E1283,Sales,Junior,33,11.9,9350,No,4,0
+E1284,Operations,Mid,29,4.0,14250,No,3,0
+E1285,Sales,Junior,29,2.8,8600,No,2,1
+E1286,Engineering,Senior,31,2.3,24650,No,3,0
+E1287,Sales,Junior,29,1.2,9030,No,3,0
+E1288,Engineering,Junior,40,4.4,8720,No,3,0
+E1289,Operations,Mid,35,0.4,16810,No,2,0
+E1290,Operations,Mid,30,2.4,15440,Yes,2,1
+E1291,Sales,Senior,30,3.1,27000,No,2,0
+E1292,Finance,Junior,29,1.4,9700,No,3,0
+E1293,HR,Junior,38,2.2,8200,Yes,5,0
+E1294,Operations,Junior,34,2.7,8910,No,3,0
+E1295,Operations,Senior,26,1.7,27220,No,4,0
+E1296,Finance,Junior,29,3.3,9340,No,5,0
+E1297,Sales,Junior,24,3.9,11060,Yes,4,0
+E1298,Engineering,Junior,35,3.0,9090,No,4,0
+E1299,Operations,Mid,32,5.3,14700,No,4,0
+E1300,Finance,Senior,46,11.9,21090,No,3,0
+E1301,Engineering,Mid,31,6.4,11450,No,3,0
+E1302,Operations,Mid,29,1.1,13220,Yes,1,1
+E1303,Operations,Senior,30,2.5,29200,Yes,3,0
+E1304,Operations,Mid,23,2.5,11850,No,2,0
+E1305,Operations,Manager,33,3.7,43200,Yes,3,0
+E1306,HR,Mid,26,2.5,16680,No,4,0
+E1307,HR,Junior,29,4.5,6540,Yes,2,1
+E1308,Engineering,Senior,37,7.9,21920,No,2,0
+E1309,Operations,Mid,33,2.6,17310,Yes,3,0
+E1310,Engineering,Senior,31,3.7,27960,No,3,0
+E1311,HR,Senior,35,5.5,26490,No,3,0
+E1312,Engineering,Mid,24,3.2,15740,Yes,5,0
+E1313,Sales,Mid,28,1.2,17170,No,3,0
+E1314,Sales,Mid,36,5.9,15960,No,2,0
+E1315,Operations,Junior,30,6.2,6890,No,3,0
+E1316,Customer Support,Manager,35,0.9,32700,No,2,0
+E1317,Operations,Junior,36,1.5,7150,No,5,0
+E1318,Engineering,Junior,40,5.1,8700,Yes,2,0
+E1319,Engineering,Mid,38,4.1,18200,Yes,4,1
+E1320,Sales,Mid,41,2.3,12920,No,3,0
+E1321,Engineering,Junior,36,2.7,6860,No,2,0
+E1322,Operations,Senior,25,3.5,25260,Yes,4,0
+E1323,Engineering,Mid,34,5.7,10270,No,3,0
+E1324,Customer Support,Senior,22,1.8,23300,Yes,1,1
+E1325,Operations,Manager,27,1.3,36810,No,4,0
+E1326,Customer Support,Senior,31,0.9,28770,No,2,0
+E1327,Engineering,Junior,33,3.2,9470,No,3,0
+E1328,Engineering,Mid,32,2.6,18730,Yes,5,0
+E1329,Finance,Mid,30,0.4,13970,No,2,1
+E1330,Engineering,Senior,25,2.0,25910,No,2,0
+E1331,Sales,Mid,21,6.8,13240,No,3,0
+E1332,Engineering,Junior,33,1.3,9650,Yes,4,0
+E1333,Sales,Junior,32,2.1,10150,Yes,4,0
+E1334,Customer Support,Mid,40,9.7,13760,No,2,0
+E1335,Operations,Senior,32,3.5,24180,No,3,0
+E1336,Customer Support,Senior,21,4.8,24240,Yes,3,0
+E1337,Engineering,Mid,29,0.7,18250,No,4,0
+E1338,HR,Mid,43,1.3,15150,No,2,0
+E1339,Engineering,Senior,34,2.3,23240,No,2,0
+E1340,Sales,Mid,31,1.9,14520,No,4,0
+E1341,Customer Support,Mid,34,3.7,9920,Yes,3,1
+E1342,Engineering,Junior,28,6.5,8540,No,4,1
+E1343,Engineering,Mid,46,1.7,15970,No,3,0
+E1344,Customer Support,Senior,32,0.7,22600,Yes,4,0
+E1345,Engineering,Mid,38,3.4,14450,No,5,0
+E1346,Operations,Junior,40,6.4,9160,No,2,0
+E1347,Sales,Junior,32,3.3,10080,No,5,0
+E1348,Operations,Senior,34,4.1,24720,No,2,0
+E1349,Customer Support,Junior,32,1.5,9200,Yes,3,0
+E1350,Sales,Senior,31,3.7,24790,No,4,0
+E1351,Engineering,Junior,29,2.0,7860,No,4,0
+E1352,Finance,Junior,37,3.0,7680,Yes,2,1
+E1353,Engineering,Senior,37,5.0,20490,No,4,0
+E1354,Operations,Mid,31,2.0,15480,No,4,0
+E1355,Sales,Junior,36,4.3,7710,No,3,0
+E1356,Customer Support,Junior,27,2.3,9660,Yes,4,0
+E1357,Sales,Mid,35,2.1,13230,No,3,0
+E1358,Operations,Senior,33,1.1,23420,No,5,1
+E1359,Sales,Mid,45,1.9,16910,No,3,1
+E1360,Operations,Junior,25,3.1,11710,Yes,4,0
+E1361,HR,Junior,29,3.1,9420,No,3,0
+E1362,Customer Support,Manager,32,3.6,25900,Yes,2,0
+E1363,Sales,Senior,29,3.1,22880,No,5,0
+E1364,Operations,Senior,34,1.2,25470,No,2,0
+E1365,Finance,Mid,21,4.0,16300,No,3,1
+E1366,Operations,Junior,32,5.9,7990,No,4,0
+E1367,Customer Support,Junior,35,0.9,6560,No,5,0
+E1368,Sales,Senior,33,4.6,23490,Yes,1,0
+E1369,Sales,Mid,28,1.7,13440,No,3,0
+E1370,Finance,Junior,30,4.2,7950,Yes,3,1
+E1371,Finance,Senior,29,1.2,18340,No,2,0
+E1372,Customer Support,Mid,28,0.6,14910,Yes,2,1
+E1373,Sales,Mid,30,1.1,11020,No,3,0
+E1374,Sales,Junior,43,3.3,8110,No,4,0
+E1375,Sales,Mid,36,2.7,14200,No,2,0
+E1376,Customer Support,Mid,23,5.5,13980,No,5,0
+E1377,Operations,Mid,41,3.6,14640,No,4,0
+E1378,Operations,Mid,29,2.5,17490,No,4,0
+E1379,Operations,Mid,39,5.8,17790,No,3,0
+E1380,Sales,Senior,31,5.1,23100,No,4,0
+E1381,Sales,Senior,29,2.3,20930,Yes,4,0
+E1382,HR,Junior,21,2.9,7440,Yes,4,0
+E1383,Sales,Manager,28,4.7,30080,No,4,0
+E1384,HR,Senior,34,4.9,20740,Yes,1,1
+E1385,Engineering,Junior,40,6.6,9660,Yes,2,0
+E1386,Sales,Mid,33,5.7,15530,No,4,0
+E1387,Operations,Mid,37,1.9,12670,Yes,3,0
+E1388,Sales,Senior,29,4.3,21270,Yes,3,1
+E1389,Customer Support,Mid,39,4.3,17030,No,4,0
+E1390,Engineering,Mid,29,0.9,11160,Yes,3,0
+E1391,Finance,Mid,48,5.8,15520,No,3,0
+E1392,Engineering,Junior,31,3.8,10090,Yes,2,0
+E1393,Sales,Junior,29,9.4,8200,No,3,0
+E1394,Finance,Junior,37,6.0,9530,Yes,3,0
+E1395,Customer Support,Junior,33,1.6,9400,Yes,4,0
+E1396,Operations,Junior,24,1.7,8960,No,4,0
+E1397,Operations,Manager,32,0.7,29980,Yes,1,1
+E1398,Customer Support,Mid,22,0.8,14510,Yes,1,1
+E1399,Engineering,Mid,38,2.0,12240,No,4,0
+E1400,Sales,Mid,33,1.3,12700,Yes,5,0
+E1401,Sales,Junior,35,1.7,10300,Yes,3,0
+E1402,Operations,Senior,33,1.5,22190,No,4,0
+E1403,Customer Support,Senior,35,8.5,18450,Yes,2,0
+E1404,Customer Support,Mid,34,7.3,16220,No,4,0
+E1405,Sales,Senior,30,9.7,27240,Yes,3,0
+E1406,Engineering,Junior,33,1.4,10310,No,4,0
+E1407,Sales,Junior,38,3.5,9640,No,3,0
+E1408,Operations,Junior,30,3.5,9270,No,3,0
+E1409,Engineering,Junior,37,1.1,6040,No,5,0
+E1410,Sales,Senior,38,4.3,26030,Yes,4,1
+E1411,Finance,Senior,22,0.9,21230,No,4,0
+E1412,Sales,Mid,28,1.0,14460,No,4,0
+E1413,Sales,Junior,31,1.2,9790,No,3,0
+E1414,Operations,Manager,38,1.7,37950,No,2,0
+E1415,Sales,Junior,33,1.6,9110,Yes,3,0
+E1416,Customer Support,Senior,38,0.5,27720,Yes,4,1
+E1417,HR,Senior,38,5.4,29170,No,3,0
+E1418,Engineering,Senior,21,2.9,22360,Yes,2,1
+E1419,Finance,Manager,28,4.4,32770,No,4,0
+E1420,Sales,Junior,27,3.3,11600,No,3,0
+E1421,Operations,Senior,31,2.8,27110,No,3,0
+E1422,Engineering,Mid,33,2.0,15090,No,4,0
+E1423,Customer Support,Senior,34,7.3,21900,Yes,3,1
+E1424,Engineering,Junior,32,4.5,9690,No,4,0
+E1425,Operations,Senior,31,2.3,30110,Yes,4,0
+E1426,Operations,Senior,35,2.8,22500,No,3,0
+E1427,Customer Support,Junior,41,6.2,9940,No,4,0
+E1428,Engineering,Junior,26,2.0,7940,No,4,0
+E1429,Customer Support,Senior,36,2.1,27610,No,3,0
+E1430,Sales,Senior,39,5.1,25110,Yes,5,0
+E1431,Customer Support,Junior,30,5.3,11110,No,3,0
+E1432,Sales,Mid,36,0.6,16440,No,4,0
+E1433,Operations,Mid,29,4.2,15700,No,5,0
+E1434,Operations,Junior,31,4.5,8410,No,3,0
+E1435,Sales,Junior,32,1.9,8200,Yes,3,0
+E1436,Customer Support,Senior,37,3.2,23500,Yes,4,1
+E1437,Operations,Junior,37,5.8,9970,No,2,0
+E1438,Sales,Mid,27,8.0,15570,No,4,0
+E1439,Finance,Mid,32,8.6,15960,No,3,0
+E1440,Operations,Mid,33,2.1,15790,No,4,0
+E1441,Engineering,Junior,32,5.9,10270,No,2,0
+E1442,Finance,Junior,33,7.6,11210,No,4,0
+E1443,Customer Support,Junior,28,3.0,9520,Yes,3,1
+E1444,Engineering,Manager,27,3.4,40850,No,4,0
+E1445,Finance,Senior,33,2.2,19990,Yes,4,0
+E1446,Customer Support,Junior,21,1.5,6970,No,5,0
+E1447,Operations,Junior,31,4.3,8100,No,4,0
+E1448,Operations,Mid,30,0.6,16300,No,2,0
+E1449,Finance,Senior,37,9.1,21060,No,4,0
+E1450,Finance,Mid,35,4.9,13030,No,3,0
+E1451,Operations,Junior,28,2.2,9950,No,5,0
+E1452,Customer Support,Senior,30,5.6,24270,Yes,2,0
+E1453,Customer Support,Junior,30,3.4,9000,Yes,3,1
+E1454,Customer Support,Senior,27,3.0,22290,Yes,2,0
+E1455,Finance,Manager,22,4.6,39710,No,2,0
+E1456,Customer Support,Senior,36,4.0,25110,Yes,2,0
+E1457,Customer Support,Senior,36,3.4,24330,No,3,0
+E1458,Engineering,Mid,24,2.5,13220,No,4,1
+E1459,Customer Support,Mid,22,5.0,12740,Yes,4,0
+E1460,Engineering,Mid,31,1.4,18290,Yes,3,1
+E1461,Operations,Junior,36,1.3,8400,Yes,3,0
+E1462,Engineering,Junior,26,0.7,8630,No,3,0
+E1463,Sales,Mid,34,1.7,13980,No,1,1
+E1464,Customer Support,Junior,34,2.3,7600,Yes,3,1
+E1465,Sales,Mid,38,1.2,12850,No,4,0
+E1466,Operations,Manager,27,6.8,37670,No,4,0
+E1467,Sales,Manager,32,1.0,26980,No,5,0
+E1468,Customer Support,Manager,31,4.0,41180,No,4,0
+E1469,HR,Mid,31,1.0,12280,No,4,0
+E1470,Customer Support,Junior,30,2.4,6910,Yes,4,0
+E1471,Customer Support,Mid,41,5.1,10970,No,4,0
+E1472,HR,Mid,33,5.6,15060,Yes,3,1
+E1473,Engineering,Mid,28,3.7,19270,Yes,4,0
+E1474,Finance,Junior,40,1.6,10180,Yes,4,0
+E1475,Customer Support,Junior,43,2.9,9720,No,3,0
+E1476,Sales,Junior,25,5.7,8760,No,4,0
+E1477,Operations,Mid,30,0.4,16560,Yes,3,0
+E1478,Engineering,Senior,36,4.0,25090,No,4,1
+E1479,Engineering,Junior,33,4.4,9340,No,3,0
+E1480,Customer Support,Mid,27,2.2,15890,Yes,2,0
+E1481,Operations,Junior,36,0.9,11120,No,4,0
+E1482,Sales,Senior,32,3.5,27990,No,3,0
+E1483,Operations,Junior,38,1.6,11090,Yes,2,0
+E1484,Sales,Senior,46,1.5,24360,Yes,2,0
+E1485,Operations,Junior,40,4.9,10520,No,3,0
+E1486,Sales,Junior,32,1.7,10040,Yes,4,0
+E1487,Engineering,Senior,29,3.8,20430,No,3,0
+E1488,Operations,Mid,31,3.8,13630,Yes,3,0
+E1489,Operations,Mid,22,1.0,16920,No,4,0
+E1490,Customer Support,Mid,24,1.9,15350,Yes,2,1
+E1491,Customer Support,Senior,26,2.7,27560,No,3,0
+E1492,Finance,Mid,47,3.0,15530,No,4,0
+E1493,Sales,Senior,31,3.1,24320,No,5,0
+E1494,Engineering,Junior,41,3.9,8250,No,3,0
+E1495,Finance,Mid,42,3.8,11450,No,3,1
+E1496,Engineering,Junior,33,4.8,10210,Yes,3,0
+E1497,Sales,Junior,34,1.8,8520,Yes,4,1
+E1498,Operations,Junior,36,2.1,8940,No,3,0
+E1499,Customer Support,Junior,26,0.5,8370,Yes,1,1
+E1500,Sales,Junior,39,0.9,9720,No,3,1
+E1501,Sales,Senior,25,9.0,23280,No,4,0
+E1502,Finance,Senior,31,0.9,22350,No,4,0
+E1503,Customer Support,Mid,33,1.3,14010,No,1,1
+E1504,Engineering,Senior,22,0.5,22490,No,2,1
+E1505,Customer Support,Senior,34,4.3,24090,Yes,2,0
+E1506,Engineering,Junior,23,2.7,9510,No,3,0
+E1507,Finance,Mid,24,2.5,9940,No,5,0
+E1508,Operations,Mid,39,7.8,13340,Yes,3,0
+E1509,HR,Senior,44,4.7,23310,No,3,0
+E1510,Sales,Junior,22,0.7,10270,No,4,0
+E1511,Operations,Junior,27,1.7,9930,Yes,4,0
+E1512,Operations,Junior,22,7.6,8380,No,4,0
+E1513,Sales,Manager,33,2.1,31700,Yes,4,0
+E1514,Engineering,Junior,37,1.8,9030,No,4,0
+E1515,HR,Junior,33,3.1,7970,No,3,0
+E1516,Sales,Mid,47,3.3,16290,No,4,0
+E1517,Customer Support,Junior,26,2.3,11010,Yes,4,1
+E1518,Sales,Senior,24,5.6,27710,Yes,3,1
+E1519,Customer Support,Mid,33,3.5,16960,Yes,3,0
+E1520,Sales,Junior,38,1.5,8180,Yes,3,0
+E1521,Engineering,Junior,23,5.8,6740,No,2,1
+E1522,Sales,Junior,24,1.0,7810,Yes,3,1
+E1523,Operations,Junior,33,2.3,9630,Yes,3,0
+E1524,Customer Support,Junior,35,2.5,11300,Yes,3,0
+E1525,Engineering,Junior,30,5.2,10420,Yes,4,0
+E1526,Customer Support,Mid,32,2.6,15920,Yes,3,0
+E1527,Engineering,Junior,36,1.4,8190,No,3,0
+E1528,Sales,Junior,21,0.2,9650,No,4,0
+E1529,Sales,Mid,44,1.1,13820,Yes,4,1
+E1530,Engineering,Junior,38,7.6,7530,No,2,0
+E1531,Customer Support,Senior,33,6.1,21800,No,4,0
+E1532,Customer Support,Junior,36,3.7,7980,Yes,3,0
+E1533,HR,Manager,28,4.4,43910,No,5,0
+E1534,Sales,Senior,30,8.0,22250,Yes,4,0
+E1535,Sales,Mid,28,8.8,17200,No,2,0
+E1536,Engineering,Junior,31,4.0,9370,No,3,0
+E1537,Engineering,Junior,30,3.4,9170,No,5,0
+E1538,Customer Support,Mid,32,1.5,16010,Yes,4,0
+E1539,Engineering,Junior,40,1.8,9550,No,4,0
+E1540,Operations,Mid,37,0.8,19320,No,4,0
+E1541,Sales,Junior,37,3.5,7970,No,2,0
+E1542,HR,Senior,32,4.3,23110,No,2,0
+E1543,Customer Support,Junior,23,4.4,9610,Yes,3,0
+E1544,Finance,Senior,43,2.3,26930,No,3,0
+E1545,Sales,Mid,31,5.4,12900,No,4,0
+E1546,Engineering,Junior,37,2.1,8780,Yes,3,0
+E1547,Customer Support,Junior,34,4.2,10700,Yes,3,1
+E1548,Engineering,Junior,32,0.7,9040,Yes,2,1
+E1549,Sales,Mid,33,8.6,14880,No,4,0
+E1550,Operations,Senior,35,2.3,23560,No,4,0
+E1551,Finance,Mid,32,3.0,13970,No,5,0
+E1552,Sales,Junior,24,5.1,10220,No,4,0
+E1553,Operations,Mid,28,3.2,13180,No,2,0
+E1554,Customer Support,Junior,38,7.1,9740,Yes,3,0
+E1555,Sales,Mid,34,7.0,15970,No,4,0
+E1556,Operations,Manager,33,0.9,30310,No,3,0
+E1557,Finance,Senior,42,2.4,25950,Yes,3,0
+E1558,Sales,Senior,38,1.4,26970,No,3,0
+E1559,Customer Support,Mid,27,1.2,18720,Yes,5,0
+E1560,Sales,Mid,32,1.1,16290,Yes,3,0
+E1561,Engineering,Senior,28,7.1,24390,No,4,0
+E1562,Sales,Junior,26,1.9,9540,Yes,3,0
+E1563,Customer Support,Junior,34,10.1,7720,No,1,0
+E1564,Engineering,Mid,22,2.3,16720,No,4,0
+E1565,Operations,Junior,39,2.4,10070,No,3,0
+E1566,Sales,Junior,42,2.6,7800,Yes,2,1
+E1567,Sales,Junior,29,2.8,6970,No,4,0
+E1568,Operations,Junior,29,9.1,7520,No,3,0
+E1569,Customer Support,Senior,32,2.6,23230,Yes,2,0
+E1570,Operations,Senior,26,6.8,22570,No,4,0
+E1571,Customer Support,Senior,38,6.7,28140,Yes,4,0
+E1572,Customer Support,Senior,29,7.7,25160,No,3,0
+E1573,Engineering,Junior,35,7.5,8610,Yes,4,1
+E1574,Sales,Mid,34,2.4,16450,No,3,0
+E1575,Operations,Mid,35,2.5,15390,No,5,0
+E1576,Finance,Mid,28,2.5,13830,No,4,0
+E1577,Operations,Mid,21,4.3,13390,No,2,0
+E1578,Finance,Senior,36,4.7,23130,No,5,0
+E1579,Finance,Junior,33,1.3,10630,No,4,0
+E1580,Sales,Junior,33,3.1,10080,Yes,3,0
+E1581,Operations,Junior,38,1.6,11440,Yes,3,1
+E1582,Finance,Junior,25,5.8,8620,Yes,4,0
+E1583,Engineering,Junior,27,7.0,9690,No,3,0
+E1584,Engineering,Junior,24,3.3,8340,No,2,1
+E1585,Sales,Senior,42,5.2,22360,No,4,0
+E1586,Customer Support,Mid,32,5.0,13320,No,3,0
+E1587,Sales,Mid,36,3.0,12320,Yes,3,0
+E1588,HR,Mid,25,1.8,17170,No,4,0
+E1589,Operations,Manager,24,1.9,35040,Yes,5,0
+E1590,HR,Senior,32,3.1,20000,No,2,0
+E1591,Operations,Mid,35,7.2,12360,No,4,0
+E1592,Customer Support,Mid,33,9.5,14750,Yes,3,0
+E1593,Engineering,Mid,31,1.7,15300,No,4,0
+E1594,Customer Support,Junior,40,1.5,9280,No,2,0
+E1595,Finance,Senior,26,5.9,20470,No,4,0
+E1596,Customer Support,Junior,43,3.7,7500,No,3,0
+E1597,Operations,Junior,23,3.9,6910,Yes,4,0
+E1598,Finance,Mid,25,4.3,15800,No,3,1
+E1599,Finance,Manager,31,1.6,35520,Yes,4,0
+E1600,Sales,Junior,30,1.4,10650,Yes,2,0
+E1601,HR,Senior,36,3.6,22910,Yes,3,1
+E1602,Engineering,Mid,27,2.3,15530,No,3,0
+E1603,Customer Support,Junior,25,2.2,8350,Yes,4,0
+E1604,Engineering,Junior,31,5.8,7170,Yes,5,0
+E1605,Customer Support,Senior,35,6.5,27350,No,3,0
+E1606,Operations,Manager,40,4.0,28600,No,3,0
+E1607,Operations,Senior,26,8.8,26320,No,3,0
+E1608,Engineering,Manager,32,2.6,41480,No,2,0
+E1609,Sales,Senior,38,1.7,20720,No,4,1
+E1610,Operations,Junior,40,6.4,8460,No,4,0
+E1611,Customer Support,Junior,33,4.6,8820,No,3,0
+E1612,Finance,Junior,29,4.0,8400,No,5,0
+E1613,Customer Support,Junior,24,5.5,9910,No,3,1
+E1614,Customer Support,Senior,40,3.0,18870,No,3,0
+E1615,Sales,Junior,21,12.3,7360,Yes,2,0
+E1616,Operations,Mid,36,1.6,15250,No,2,0
+E1617,Finance,Junior,32,0.5,7880,No,5,0
+E1618,Engineering,Mid,30,4.3,16230,No,4,0
+E1619,HR,Senior,35,9.3,20890,No,3,0
+E1620,Engineering,Junior,25,1.1,8100,No,3,1
+E1621,Sales,Mid,34,3.8,17530,Yes,4,0
+E1622,Operations,Mid,34,4.7,13580,No,3,0
+E1623,Engineering,Mid,44,1.5,12950,No,1,0
+E1624,Customer Support,Senior,35,2.8,23290,No,5,0
+E1625,Sales,Junior,33,2.1,9040,No,4,0
+E1626,Engineering,Senior,31,1.6,23920,No,3,0
+E1627,Engineering,Senior,37,2.2,23270,No,3,0
+E1628,Customer Support,Junior,32,2.2,10920,Yes,2,0
+E1629,Sales,Junior,34,3.5,7840,Yes,4,0
+E1630,Operations,Mid,38,1.8,14800,No,4,0
+E1631,Finance,Senior,28,1.6,25830,Yes,3,0
+E1632,Sales,Junior,27,2.0,7590,No,3,0
+E1633,Finance,Mid,24,2.3,16620,Yes,2,0
+E1634,Operations,Junior,40,3.6,9610,No,3,0
+E1635,Engineering,Junior,39,1.6,7680,No,4,0
+E1636,Engineering,Mid,34,1.3,17330,No,4,0
+E1637,Sales,Junior,41,2.7,10420,No,4,0
+E1638,Engineering,Mid,40,1.2,12580,No,4,0
+E1639,Engineering,Senior,30,0.9,26250,No,4,0
+E1640,Sales,Junior,33,5.5,8250,Yes,5,0
+E1641,Sales,Mid,41,5.4,14700,No,2,0
+E1642,HR,Mid,35,2.7,15830,Yes,3,0
+E1643,Engineering,Junior,37,3.3,9550,No,2,0
+E1644,Engineering,Mid,26,0.2,14460,No,3,0
+E1645,Operations,Senior,36,9.1,21380,No,4,0
+E1646,Operations,Senior,21,1.2,27140,No,3,0
+E1647,Engineering,Junior,38,2.0,8210,No,2,0
+E1648,Engineering,Senior,21,2.5,23410,No,2,0
+E1649,Operations,Mid,29,2.7,13770,No,2,0
+E1650,Engineering,Junior,36,1.9,9040,Yes,3,0
+E1651,Operations,Junior,30,3.7,7960,Yes,2,0
+E1652,Engineering,Junior,33,5.1,9120,No,2,0
+E1653,Operations,Senior,27,4.1,24140,No,4,0
+E1654,Sales,Manager,42,3.3,37850,Yes,5,0
+E1655,Sales,Senior,38,0.6,25850,No,3,1
+E1656,Customer Support,Junior,30,8.3,11250,No,3,0
+E1657,Engineering,Mid,42,5.7,14890,Yes,5,0
+E1658,Sales,Junior,29,5.2,8950,Yes,3,1
+E1659,Engineering,Mid,33,0.6,14130,Yes,4,1
+E1660,Customer Support,Junior,29,2.2,8020,Yes,4,0
+E1661,Operations,Junior,37,2.3,10640,No,3,0
+E1662,Operations,Mid,40,6.3,13990,No,4,0
+E1663,Customer Support,Mid,27,6.9,12020,Yes,3,0
+E1664,Customer Support,Manager,22,1.9,32770,Yes,3,0
+E1665,Customer Support,Junior,35,7.5,9970,No,3,0
+E1666,Engineering,Senior,34,3.6,20420,No,3,0
+E1667,Operations,Mid,35,5.0,17860,Yes,3,0
+E1668,Sales,Mid,30,6.1,16560,Yes,2,0
+E1669,Finance,Junior,39,3.5,9160,No,3,1
+E1670,Sales,Junior,32,8.7,8210,No,5,0
+E1671,HR,Mid,30,4.6,13710,No,3,0
+E1672,Customer Support,Junior,24,10.0,9850,Yes,3,0
+E1673,Engineering,Junior,31,8.0,9360,Yes,4,1
+E1674,Engineering,Mid,29,0.3,14150,No,2,1
+E1675,Engineering,Junior,30,1.4,7110,No,1,1
+E1676,Operations,Mid,31,2.1,15900,No,4,0
+E1677,Operations,Junior,41,9.1,7370,Yes,2,1
+E1678,Operations,Mid,39,5.7,15840,Yes,2,0
+E1679,Finance,Mid,32,1.8,14350,No,4,0
+E1680,Customer Support,Mid,43,2.4,14350,No,2,0
+E1681,HR,Junior,30,1.8,8650,No,3,0
+E1682,Engineering,Mid,32,2.4,13340,Yes,4,0
+E1683,Sales,Mid,25,2.5,14580,No,3,0
+E1684,Operations,Mid,28,3.5,16050,No,4,0
+E1685,Engineering,Junior,51,5.5,9140,No,4,0
+E1686,Finance,Senior,23,1.7,25600,No,3,0
+E1687,Customer Support,Manager,27,1.5,35290,Yes,3,0
+E1688,Engineering,Junior,32,1.5,8940,Yes,2,1
+E1689,Customer Support,Junior,21,3.8,7940,Yes,3,1
+E1690,Engineering,Senior,37,3.2,20010,No,3,0
+E1691,Operations,Junior,37,3.8,11150,Yes,2,0
+E1692,Sales,Mid,35,3.3,15690,Yes,4,0
+E1693,Operations,Junior,24,1.4,10350,No,2,1
+E1694,Engineering,Junior,26,3.0,8450,Yes,3,0
+E1695,HR,Senior,29,2.3,29350,No,5,0
+E1696,Customer Support,Junior,36,1.7,11250,No,2,1
+E1697,Operations,Junior,45,6.6,8390,No,4,0
+E1698,Operations,Mid,27,2.3,16690,No,3,0
+E1699,Engineering,Senior,29,2.2,18340,No,1,1
+E1700,Operations,Mid,27,1.7,14190,No,5,0
+E1701,Operations,Mid,34,3.9,14920,No,4,0
+E1702,HR,Junior,24,2.1,9570,No,3,0
+E1703,Operations,Mid,34,1.4,16670,No,4,0
+E1704,Finance,Junior,41,5.7,8700,No,3,0
+E1705,Finance,Mid,28,4.7,15990,No,4,0
+E1706,Operations,Mid,33,6.5,14860,No,4,0
+E1707,Customer Support,Senior,31,1.6,30610,No,5,0
+E1708,Operations,Junior,25,0.5,7120,No,3,1
+E1709,Customer Support,Junior,27,1.1,8520,No,3,0
+E1710,Finance,Senior,29,1.9,24470,No,3,0
+E1711,Sales,Mid,22,5.4,15300,No,4,0
+E1712,Engineering,Senior,24,4.1,16490,No,3,0
+E1713,Sales,Junior,37,5.4,7950,No,3,0
+E1714,Engineering,Mid,30,0.4,16150,No,2,0
+E1715,Sales,Mid,27,1.5,15660,No,2,0
+E1716,Sales,Mid,35,8.9,10490,No,2,0
+E1717,Engineering,Junior,34,2.5,8480,No,5,0
+E1718,Finance,Mid,25,3.2,15570,No,3,0
+E1719,Sales,Junior,31,1.5,8860,Yes,3,0
+E1720,Engineering,Mid,21,1.7,14200,No,5,0
+E1721,Finance,Mid,31,3.1,10530,No,3,0
+E1722,Customer Support,Mid,40,4.2,12410,Yes,3,0
+E1723,Operations,Mid,33,0.9,14070,Yes,3,0
+E1724,Customer Support,Mid,30,3.0,17400,Yes,2,0
+E1725,Customer Support,Mid,36,1.4,13540,Yes,4,1
+E1726,Customer Support,Junior,21,3.7,9000,No,4,0
+E1727,Operations,Junior,42,1.7,7870,Yes,3,1
+E1728,Sales,Mid,37,4.5,14950,No,4,0
+E1729,Sales,Mid,39,2.6,17470,Yes,3,0
+E1730,Customer Support,Manager,21,1.2,34840,No,2,0
+E1731,Sales,Junior,24,4.1,8770,No,1,1
+E1732,Operations,Senior,29,2.2,27390,No,4,0
+E1733,Customer Support,Senior,21,5.3,20910,No,3,0
+E1734,Sales,Mid,37,3.8,15000,No,4,0
+E1735,Sales,Senior,29,3.2,21510,No,4,0
+E1736,Operations,Junior,21,1.1,10060,No,4,0
+E1737,Finance,Junior,34,3.7,8630,Yes,1,1
+E1738,Engineering,Junior,32,3.2,10270,No,4,0
+E1739,Sales,Junior,30,1.3,11090,No,4,0
+E1740,Sales,Junior,25,2.0,8030,No,3,0
+E1741,Engineering,Mid,32,9.9,17480,No,3,0
+E1742,Engineering,Junior,31,1.2,10560,Yes,2,1
+E1743,Finance,Junior,25,2.6,8760,Yes,2,0
+E1744,Operations,Mid,37,2.0,13440,No,3,0
+E1745,Engineering,Junior,30,3.8,10290,No,3,0
+E1746,Customer Support,Junior,32,7.8,9040,No,2,0
+E1747,Customer Support,Junior,31,8.1,8560,Yes,2,1
+E1748,HR,Mid,29,1.4,15590,No,3,0
+E1749,Customer Support,Manager,26,3.8,35110,Yes,3,1
+E1750,Sales,Junior,30,4.4,9290,No,2,0
+E1751,Engineering,Junior,23,0.6,10180,No,3,0
+E1752,Customer Support,Junior,34,8.1,9570,No,5,0
+E1753,Engineering,Manager,29,3.1,32740,Yes,1,1
+E1754,Sales,Junior,32,11.5,9270,No,2,0
+E1755,Operations,Mid,34,4.5,13160,No,4,0
+E1756,Sales,Senior,32,3.8,19930,Yes,2,1
+E1757,Customer Support,Senior,31,0.8,24630,No,1,1
+E1758,Sales,Junior,23,0.4,9970,Yes,3,0
+E1759,Operations,Manager,41,5.9,27300,No,3,0
+E1760,Engineering,Mid,25,3.3,17370,No,3,0
+E1761,Engineering,Junior,21,0.8,11800,No,4,0
+E1762,Customer Support,Senior,33,4.3,29610,No,4,0
+E1763,Sales,Senior,28,1.5,13870,Yes,4,1
+E1764,Sales,Mid,23,1.4,16300,Yes,1,0
+E1765,Sales,Mid,27,5.3,15410,Yes,2,0
+E1766,Engineering,Mid,21,1.9,16690,Yes,2,0
+E1767,Customer Support,Senior,27,2.2,28440,Yes,4,0
+E1768,Finance,Junior,31,1.2,9370,No,3,0
+E1769,Engineering,Mid,43,3.0,11870,No,4,0
+E1770,Operations,Mid,37,3.4,13690,Yes,3,0
+E1771,Customer Support,Senior,40,4.1,24530,No,3,0
+E1772,Finance,Junior,31,2.1,9270,No,2,0
+E1773,Finance,Mid,32,5.2,16510,Yes,4,0
+E1774,Customer Support,Mid,34,5.5,15270,Yes,5,0
+E1775,Sales,Senior,26,5.9,28820,Yes,2,0
+E1776,Customer Support,Junior,29,0.7,7910,Yes,2,0
+E1777,Customer Support,Senior,38,8.9,22210,Yes,3,0
+E1778,Engineering,Mid,32,1.1,16840,Yes,3,1
+E1779,Sales,Mid,21,5.4,15840,No,3,0
+E1780,Sales,Junior,33,2.9,11500,Yes,2,1
+E1781,Customer Support,Senior,24,7.5,21070,Yes,4,0
+E1782,Sales,Junior,41,3.5,6750,No,4,0
+E1783,HR,Mid,44,3.5,14400,No,4,0
+E1784,HR,Manager,31,1.2,41760,No,4,0
+E1785,Operations,Mid,34,2.4,13520,No,5,0
+E1786,Operations,Mid,25,2.9,13060,No,3,0
+E1787,Sales,Junior,28,4.5,9790,No,3,0
+E1788,Operations,Senior,30,2.1,24490,No,3,0
+E1789,Engineering,Mid,30,8.5,15510,No,3,0
+E1790,Customer Support,Junior,28,0.4,8770,No,1,0
+E1791,Engineering,Junior,30,4.0,7380,No,3,0
+E1792,Sales,Junior,27,6.8,11840,Yes,5,0
+E1793,Customer Support,Junior,34,6.7,8200,Yes,3,0
+E1794,Engineering,Mid,31,1.9,17280,No,3,0
+E1795,Engineering,Manager,40,3.5,27980,No,4,0
+E1796,HR,Junior,27,0.9,8290,No,4,0
+E1797,Sales,Junior,36,0.9,7050,Yes,2,1
+E1798,Sales,Junior,33,1.9,7340,No,1,1
+E1799,Sales,Mid,30,8.0,11930,No,4,0
+E1800,Operations,Junior,43,0.8,9670,No,4,0
+E1801,Engineering,Junior,41,2.9,8810,No,4,0
+E1802,Sales,Mid,29,4.0,15810,No,4,0
+E1803,Sales,Mid,42,1.8,15770,Yes,5,0
+E1804,Sales,Mid,22,7.3,12140,Yes,5,0
+E1805,Operations,Senior,28,4.1,22920,No,3,0
+E1806,Engineering,Mid,24,3.2,11630,No,5,0
+E1807,Sales,Senior,29,2.9,29160,Yes,3,0
+E1808,Engineering,Junior,34,2.3,9810,No,4,0
+E1809,Engineering,Mid,30,4.0,14610,No,3,0
+E1810,Operations,Junior,31,2.1,6770,Yes,2,0
+E1811,Engineering,Mid,44,0.8,17150,No,4,0
+E1812,Sales,Senior,31,3.6,21550,Yes,3,0
+E1813,Operations,Junior,28,1.5,7420,No,4,0
+E1814,Operations,Junior,37,4.1,6760,No,4,0
+E1815,Finance,Junior,30,3.0,10930,No,5,0
+E1816,HR,Mid,31,3.1,17010,No,3,0
+E1817,Operations,Senior,24,0.8,22310,No,4,0
+E1818,Finance,Mid,28,0.9,16630,No,2,1
+E1819,Operations,Senior,33,0.7,18010,No,2,0
+E1820,Customer Support,Mid,23,2.2,17690,Yes,4,0
+E1821,Sales,Manager,33,0.8,37000,No,4,0
+E1822,Engineering,Junior,30,2.8,11100,No,4,0
+E1823,Operations,Junior,24,2.7,9660,Yes,4,0
+E1824,Operations,Senior,29,2.9,21670,No,5,0
+E1825,Operations,Junior,25,7.1,7030,Yes,3,0
+E1826,Sales,Junior,38,3.2,10360,Yes,3,0
+E1827,Engineering,Manager,24,5.3,30340,No,2,0
+E1828,Customer Support,Manager,36,4.5,40180,Yes,3,0
+E1829,Customer Support,Mid,34,1.6,17180,No,2,0
+E1830,Sales,Mid,36,7.5,13030,No,3,0
+E1831,Sales,Senior,35,2.2,26090,No,1,0
+E1832,Operations,Mid,32,6.2,17290,No,5,0
+E1833,Customer Support,Junior,37,2.6,9260,Yes,2,0
+E1834,Finance,Junior,32,4.9,8160,No,2,0
+E1835,Operations,Manager,29,10.3,26760,Yes,3,0
+E1836,Customer Support,Senior,33,5.6,25790,No,4,0
+E1837,Customer Support,Senior,35,1.5,22960,Yes,2,0
+E1838,Operations,Mid,21,3.7,13180,Yes,2,1
+E1839,Customer Support,Junior,35,3.9,8220,No,1,0
+E1840,Customer Support,Mid,35,7.1,14480,Yes,4,0
+E1841,Finance,Manager,31,5.5,47120,No,4,0
+E1842,HR,Mid,26,1.2,14840,No,3,1
+E1843,Customer Support,Junior,40,5.1,10290,No,3,0
+E1844,Finance,Junior,32,3.8,7940,No,4,0
+E1845,Finance,Junior,37,1.7,10890,Yes,5,0
+E1846,Engineering,Senior,42,2.0,24040,No,4,0
+E1847,Customer Support,Junior,21,4.0,9500,No,3,0
+E1848,Operations,Senior,21,6.3,22030,Yes,1,0
+E1849,Customer Support,Mid,39,0.9,13950,No,5,0
+E1850,Operations,Junior,22,3.5,7650,No,4,0
+E1851,Operations,Junior,21,4.2,9990,No,4,0
+E1852,Operations,Manager,39,4.9,41370,No,4,0
+E1853,Customer Support,Mid,36,3.9,16570,Yes,2,0
+E1854,Finance,Manager,34,4.7,36120,Yes,2,1
+E1855,Operations,Mid,32,5.8,15450,No,4,0
+E1856,Sales,Manager,30,1.2,42220,No,4,0
+E1857,Finance,Mid,36,4.5,15010,Yes,2,0
+E1858,Sales,Junior,30,4.9,8520,No,2,0
+E1859,Customer Support,Senior,31,3.5,24780,Yes,2,0
+E1860,Sales,Junior,38,1.8,8590,No,5,0
+E1861,Finance,Senior,36,4.0,26640,Yes,2,1
+E1862,Sales,Mid,21,0.6,14730,Yes,3,1
+E1863,Finance,Junior,21,4.0,7580,No,3,0
+E1864,Customer Support,Mid,26,3.5,12160,No,2,1
+E1865,Customer Support,Mid,34,2.0,11930,No,5,0
+E1866,Engineering,Junior,34,2.1,10800,No,1,0
+E1867,Engineering,Manager,40,1.0,36090,No,3,0
+E1868,Operations,Junior,34,2.2,10580,No,3,0
+E1869,Finance,Mid,38,2.1,17930,Yes,3,0
+E1870,HR,Senior,40,0.6,23120,Yes,2,1
+E1871,Finance,Senior,36,3.1,31830,No,4,0
+E1872,Engineering,Junior,30,6.2,8840,No,4,0
+E1873,Finance,Mid,37,4.6,15940,No,3,0
+E1874,Operations,Junior,25,8.9,8110,Yes,2,0
+E1875,Operations,Mid,31,4.8,15880,No,5,0
+E1876,Sales,Junior,38,3.3,8530,Yes,5,0
+E1877,Sales,Mid,27,5.5,16240,Yes,4,1
+E1878,Customer Support,Junior,26,2.8,11220,Yes,3,0
+E1879,Engineering,Mid,41,0.5,16360,No,4,0
+E1880,Operations,Mid,38,2.2,12500,No,4,1
+E1881,Customer Support,Junior,35,3.4,7270,No,4,0
+E1882,Sales,Junior,45,6.3,7790,No,2,0
+E1883,Operations,Senior,34,2.6,30080,Yes,4,0
+E1884,Operations,Senior,30,0.6,22430,No,3,1
+E1885,Operations,Manager,34,3.3,25210,No,2,0
+E1886,Customer Support,Mid,37,13.3,13620,No,4,0
+E1887,Operations,Senior,30,0.7,25090,No,4,0
+E1888,Engineering,Junior,31,2.2,8210,No,4,0
+E1889,Customer Support,Junior,41,5.2,10230,No,3,0
+E1890,Engineering,Senior,37,3.5,28140,No,3,0
+E1891,Operations,Junior,37,1.5,8200,Yes,4,0
+E1892,Engineering,Mid,33,1.1,17670,No,4,0
+E1893,Customer Support,Junior,31,2.8,8080,Yes,3,1
+E1894,Operations,Senior,44,0.8,29750,Yes,3,0
+E1895,Sales,Mid,28,3.4,14030,No,3,0
+E1896,Operations,Mid,42,4.6,18010,No,5,0
+E1897,Customer Support,Senior,41,4.3,23880,Yes,3,0
+E1898,Sales,Junior,23,0.5,8090,No,2,0
+E1899,Operations,Senior,43,1.9,23850,Yes,2,0
+E1900,Sales,Mid,33,1.8,15350,Yes,5,0
+E1901,Customer Support,Senior,33,5.5,20800,No,4,0
+E1902,Customer Support,Junior,26,1.5,9640,No,3,0
+E1903,Sales,Mid,30,1.4,12720,Yes,5,0
+E1904,Sales,Senior,37,4.1,20350,Yes,1,1
+E1905,Operations,Senior,26,3.0,24190,Yes,3,0
+E1906,HR,Junior,28,2.4,9780,No,3,0
+E1907,Sales,Mid,35,2.0,12960,No,3,0
+E1908,Engineering,Mid,30,1.3,15630,Yes,3,0
+E1909,Finance,Senior,29,1.5,28330,No,2,0
+E1910,Customer Support,Mid,34,2.3,15180,Yes,2,1
+E1911,Customer Support,Mid,33,2.4,13940,No,5,0
+E1912,Operations,Manager,39,4.6,41600,No,5,0
+E1913,Customer Support,Junior,31,1.5,10990,No,2,0
+E1914,Customer Support,Mid,34,4.5,14570,Yes,4,0
+E1915,Customer Support,Senior,25,2.4,24890,No,1,1
+E1916,Customer Support,Senior,37,3.2,23020,Yes,3,0
+E1917,Engineering,Junior,31,1.5,9700,No,5,0
+E1918,Sales,Manager,27,2.2,41480,Yes,2,1
+E1919,Engineering,Junior,21,1.8,8160,No,4,0
+E1920,Sales,Mid,35,2.7,18780,No,3,0
+E1921,HR,Senior,32,1.6,24310,Yes,3,0
+E1922,Sales,Junior,36,2.2,8710,No,3,0
+E1923,Engineering,Junior,29,3.0,9610,No,3,0
+E1924,Sales,Manager,33,4.9,36820,No,5,1
+E1925,Customer Support,Mid,37,6.5,15350,Yes,3,0
+E1926,Engineering,Mid,29,7.5,10240,No,2,0
+E1927,Operations,Senior,43,2.0,30510,No,3,0
+E1928,Sales,Mid,28,2.6,16060,Yes,4,1
+E1929,Finance,Manager,42,0.7,36490,No,3,0
+E1930,Sales,Senior,33,3.0,27760,Yes,2,1
+E1931,Operations,Senior,33,3.7,23460,No,4,0
+E1932,Customer Support,Mid,28,7.2,14550,No,4,0
+E1933,Engineering,Junior,21,0.9,10630,No,4,0
+E1934,Operations,Senior,25,6.9,21670,Yes,5,0
+E1935,Customer Support,Junior,31,5.3,8980,Yes,4,0
+E1936,Operations,Senior,29,3.4,27120,No,2,0
+E1937,Customer Support,Senior,39,6.9,24720,No,4,0
+E1938,Operations,Junior,30,1.3,9690,No,2,0
+E1939,Operations,Junior,41,3.2,7630,No,5,0
+E1940,Customer Support,Junior,39,2.8,6770,No,4,0
+E1941,Sales,Junior,33,6.5,9980,Yes,3,0
+E1942,Customer Support,Mid,33,2.6,16590,Yes,3,0
+E1943,Engineering,Manager,26,5.9,42640,No,3,0
+E1944,Customer Support,Junior,34,2.0,11230,Yes,2,0
+E1945,Operations,Senior,33,0.4,24440,No,4,0
+E1946,Operations,Junior,32,4.3,9560,No,3,0
+E1947,Engineering,Manager,37,0.6,41580,No,2,0
+E1948,Sales,Mid,25,1.9,12020,No,3,1
+E1949,Sales,Mid,38,8.9,14940,No,3,0
+E1950,Operations,Junior,41,1.8,8560,Yes,3,1
+E1951,Engineering,Junior,24,1.4,9440,No,4,0
+E1952,Operations,Manager,34,0.8,43540,Yes,4,1
+E1953,Sales,Junior,32,8.3,8970,No,2,0
+E1954,Finance,Junior,30,3.6,8200,Yes,4,0
+E1955,Sales,Junior,44,0.7,7930,No,4,0
+E1956,Customer Support,Manager,28,0.4,31170,No,3,0
+E1957,Sales,Mid,23,0.8,15050,No,4,0
+E1958,Operations,Junior,39,15.0,6140,No,4,0
+E1959,Engineering,Mid,37,6.3,16910,No,1,0
+E1960,Operations,Manager,28,0.6,36230,Yes,2,0
+E1961,Engineering,Junior,28,7.8,8660,No,4,0
+E1962,HR,Mid,30,2.7,14980,No,3,0
+E1963,Engineering,Mid,26,3.8,14370,No,3,0
+E1964,Engineering,Junior,38,3.6,10640,No,4,0
+E1965,Engineering,Mid,27,1.9,12070,No,2,0
+E1966,Operations,Mid,33,4.0,11320,No,4,0
+E1967,Operations,Senior,24,2.3,25330,No,5,0
+E1968,Operations,Junior,28,4.7,7340,No,5,0
+E1969,Operations,Mid,28,1.1,15530,No,4,0
+E1970,Engineering,Mid,36,1.3,15960,No,3,0
+E1971,Customer Support,Junior,43,5.1,6760,Yes,3,0
+E1972,Engineering,Mid,36,8.8,14870,Yes,4,0
+E1973,Sales,Mid,30,1.4,16410,Yes,3,0
+E1974,Operations,Senior,28,4.1,22210,No,4,0
+E1975,Engineering,Manager,28,4.9,31150,No,4,0
+E1976,Sales,Mid,25,4.3,17560,No,5,0
+E1977,Finance,Junior,30,0.8,7690,No,4,0
+E1978,Finance,Mid,31,2.3,15210,No,3,0
+E1979,Engineering,Mid,42,9.8,16500,Yes,4,0
+E1980,Engineering,Senior,36,2.6,20650,No,3,0
+E1981,Operations,Junior,42,2.5,9700,Yes,2,1
+E1982,Operations,Mid,21,2.7,13330,No,3,0
+E1983,Operations,Manager,28,1.8,37860,Yes,3,0
+E1984,Engineering,Mid,34,1.8,14950,No,4,1
+E1985,Customer Support,Senior,34,6.8,27850,No,4,0
+E1986,Operations,Mid,45,1.6,17000,No,4,0
+E1987,Finance,Junior,35,1.8,10260,Yes,4,0
+E1988,Operations,Junior,34,2.8,7900,No,3,0
+E1989,Engineering,Junior,25,2.8,9240,Yes,4,0
+E1990,Customer Support,Junior,33,3.4,8180,No,3,0
+E1991,Operations,Junior,29,12.9,11780,No,4,0
+E1992,Customer Support,Junior,31,1.4,8750,No,3,0
+E1993,Sales,Mid,36,1.4,14780,No,3,0
+E1994,HR,Mid,31,1.3,13290,No,3,0
+E1995,Operations,Senior,21,8.5,23590,Yes,3,0
+E1996,Customer Support,Mid,36,5.9,12910,No,3,0
+E1997,Sales,Mid,27,4.6,15740,No,2,0
+E1998,Customer Support,Junior,36,7.2,9720,Yes,3,0
+E1999,Customer Support,Junior,33,6.3,7710,No,3,0
+E2000,Customer Support,Junior,35,7.0,8000,No,2,0
+E2001,Finance,Mid,30,2.7,16300,No,4,0
+E2002,Sales,Mid,29,1.5,13940,No,3,0
+E2003,Finance,Junior,29,3.3,9500,No,5,0
+E2004,Operations,Junior,35,1.2,7690,Yes,3,1
+E2005,Customer Support,Junior,39,2.1,12280,Yes,2,0
+E2006,Customer Support,Manager,26,7.7,23210,Yes,2,1
+E2007,Engineering,Junior,22,2.5,9090,No,2,1
+E2008,Sales,Senior,33,3.7,24740,No,3,0
+E2009,Operations,Mid,34,3.6,16440,No,5,0
+E2010,Engineering,Junior,32,4.4,7640,No,4,0
+E2011,Customer Support,Senior,36,4.6,22970,Yes,4,0
+E2012,Sales,Junior,31,2.2,8940,No,3,0
+E2013,Operations,Junior,34,6.0,8410,Yes,4,0
+E2014,HR,Mid,34,0.2,16120,No,3,0
+E2015,Customer Support,Senior,29,1.7,22810,Yes,1,0
+E2016,Customer Support,Junior,30,3.1,10450,No,2,0
+E2017,Operations,Mid,33,1.0,13740,No,2,1
+E2018,Finance,Junior,27,1.3,7180,No,4,0
+E2019,Sales,Senior,41,2.0,26670,Yes,3,0
+E2020,Sales,Junior,32,3.8,8740,No,4,0
+E2021,Engineering,Junior,30,4.2,8060,Yes,1,0
+E2022,Operations,Junior,28,4.1,9660,No,5,0
+E2023,Engineering,Mid,40,1.4,15160,Yes,5,0
+E2024,Operations,Mid,38,3.3,16070,No,5,0
+E2025,Sales,Mid,28,7.0,12030,No,3,0
+E2026,Sales,Junior,25,3.6,9400,Yes,2,0
+E2027,Sales,Mid,36,6.4,16740,Yes,2,0
+E2028,Customer Support,Manager,42,2.8,36950,No,2,0
+E2029,Sales,Mid,30,1.7,13000,No,2,1
+E2030,Sales,Junior,36,1.1,10140,Yes,3,1
+E2031,Sales,Mid,35,1.7,16830,No,3,0
+E2032,Customer Support,Mid,33,6.6,12480,No,4,1
+E2033,Engineering,Senior,41,3.6,19680,No,3,0
+E2034,Sales,Junior,37,4.0,8090,No,3,0
+E2035,Sales,Manager,26,2.4,36940,No,2,0
+E2036,Sales,Mid,33,3.3,13850,Yes,2,1
+E2037,Sales,Senior,24,3.2,21810,No,2,0
+E2038,Operations,Junior,26,5.1,7190,No,4,0
+E2039,Customer Support,Mid,27,1.2,15540,No,5,0
+E2040,Customer Support,Mid,30,1.6,17670,Yes,3,0
+E2041,Customer Support,Mid,29,1.1,14600,No,3,0
+E2042,Sales,Mid,33,2.9,17840,Yes,4,0
+E2043,HR,Junior,34,2.2,8390,No,3,0
+E2044,Operations,Senior,33,3.3,31680,Yes,4,0
+E2045,Engineering,Junior,29,1.7,7100,No,3,1
+E2046,Operations,Senior,33,0.6,25830,Yes,5,0
+E2047,Finance,Mid,35,3.0,13880,No,4,0
+E2048,Operations,Senior,42,8.4,25790,Yes,3,0
+E2049,Customer Support,Mid,33,2.7,10750,Yes,4,0
+E2050,Sales,Senior,36,3.9,22940,No,4,0
+E2051,Operations,Mid,32,1.5,17140,No,5,0
+E2052,HR,Senior,21,6.4,26560,Yes,3,0
+E2053,Sales,Junior,21,7.4,9920,No,5,0
+E2054,Sales,Junior,36,8.4,9940,No,4,0
+E2055,Sales,Manager,36,4.1,32210,Yes,4,0
+E2056,Finance,Junior,28,1.4,8960,No,3,0
+E2057,Customer Support,Junior,23,4.2,10430,No,4,0
+E2058,Engineering,Senior,37,4.3,17550,Yes,3,0
+E2059,Operations,Mid,36,3.0,17570,Yes,2,0
+E2060,Sales,Junior,21,2.5,10490,Yes,5,1
+E2061,Sales,Manager,25,6.2,34280,No,4,0
+E2062,Sales,Mid,32,3.3,15120,No,5,0
+E2063,Engineering,Manager,38,2.0,37390,No,2,0
+E2064,Operations,Manager,30,0.7,32540,Yes,1,1
+E2065,Operations,Mid,32,2.9,12920,No,4,0
+E2066,Engineering,Manager,40,2.8,34840,No,3,0
+E2067,Customer Support,Senior,34,5.7,28800,No,3,0
+E2068,Sales,Junior,37,4.3,6500,Yes,3,1
+E2069,Sales,Mid,33,2.6,16110,No,3,0
+E2070,Sales,Mid,40,8.3,19570,No,1,0
+E2071,Customer Support,Senior,32,7.3,24240,No,5,0
+E2072,Operations,Mid,33,3.7,14850,No,4,0
+E2073,Customer Support,Mid,35,1.3,13000,No,3,0
+E2074,Engineering,Senior,34,2.6,19870,Yes,5,0
+E2075,Sales,Mid,36,2.2,13370,Yes,1,0
+E2076,Finance,Mid,36,5.4,15930,Yes,3,0
+E2077,Sales,Junior,33,5.7,7750,Yes,4,0
+E2078,Customer Support,Junior,31,1.9,9860,Yes,3,0
+E2079,Sales,Junior,40,4.1,7940,Yes,4,0
+E2080,Sales,Senior,33,11.3,24340,No,5,0
+E2081,Customer Support,Senior,34,1.7,26500,No,2,1
+E2082,Customer Support,Junior,25,5.2,8380,Yes,3,0
+E2083,Engineering,Junior,30,1.1,9600,No,3,0
+E2084,Engineering,Senior,25,2.4,20860,No,2,1
+E2085,Finance,Senior,35,2.8,21590,No,3,0
+E2086,Operations,Junior,30,5.8,9380,No,3,0
+E2087,Sales,Mid,27,6.2,17960,Yes,4,0
+E2088,Operations,Mid,39,1.1,11630,No,3,0
+E2089,Engineering,Senior,33,3.4,25760,No,3,0
+E2090,Sales,Senior,31,5.8,16060,No,2,0
+E2091,Finance,Junior,46,1.3,8200,No,5,0
+E2092,Customer Support,Senior,34,2.3,19810,Yes,3,0
+E2093,Operations,Junior,21,3.6,8200,Yes,2,1
+E2094,Operations,Junior,40,4.2,8220,No,5,0
+E2095,Sales,Senior,35,3.7,18280,No,3,0
+E2096,Customer Support,Junior,47,2.7,10320,Yes,2,1
+E2097,Operations,Junior,43,5.9,9490,No,2,0
+E2098,Customer Support,Junior,28,1.8,8230,Yes,4,0
+E2099,Engineering,Manager,36,0.6,43520,Yes,4,0
+E2100,Engineering,Manager,24,2.3,40010,Yes,4,1
+E2101,Operations,Manager,33,1.1,37410,Yes,2,1
+E2102,Engineering,Junior,25,2.7,9440,No,3,1
+E2103,Finance,Senior,33,1.8,22070,Yes,3,1
+E2104,Operations,Senior,34,1.1,24800,Yes,2,1
+E2105,Engineering,Mid,39,1.0,11290,No,5,0
+E2106,Customer Support,Junior,30,3.0,9110,Yes,4,0
+E2107,Operations,Mid,42,5.3,15180,No,3,0
+E2108,Sales,Junior,22,2.5,9350,No,4,0
+E2109,Customer Support,Mid,26,2.0,14210,No,3,0
+E2110,Sales,Senior,32,4.8,21940,Yes,1,0
+E2111,Customer Support,Manager,32,1.1,32900,No,3,0
+E2112,Customer Support,Mid,23,3.4,20710,Yes,2,0
+E2113,Operations,Mid,41,2.0,17320,No,1,1
+E2114,Engineering,Senior,33,6.6,26670,Yes,3,0
+E2115,Sales,Junior,28,3.0,8160,Yes,2,0
+E2116,Engineering,Junior,30,5.1,9680,No,5,0
+E2117,Sales,Mid,33,2.0,14600,Yes,3,1
+E2118,Customer Support,Senior,32,1.5,18990,Yes,2,0
+E2119,Sales,Mid,26,1.6,16990,Yes,4,0
+E2120,Customer Support,Senior,33,4.2,20160,No,3,0
+E2121,Operations,Junior,38,0.5,8180,No,2,1
+E2122,Operations,Manager,27,5.6,38590,No,4,0
+E2123,Sales,Senior,33,1.8,23890,No,2,0
+E2124,Operations,Mid,30,1.2,9050,Yes,2,1
+E2125,Sales,Senior,32,1.7,18640,Yes,2,1
+E2126,Customer Support,Junior,38,1.6,6660,No,1,1
+E2127,Customer Support,Senior,24,7.1,30080,No,3,0
+E2128,Customer Support,Junior,26,6.1,8680,Yes,5,0
+E2129,Engineering,Mid,31,1.4,13880,No,3,0
+E2130,Engineering,Manager,39,1.5,38680,No,1,0
+E2131,Engineering,Mid,41,3.8,15150,No,3,1
+E2132,Customer Support,Junior,32,0.4,7960,Yes,5,0
+E2133,Engineering,Senior,33,1.8,29500,No,4,0
+E2134,HR,Mid,30,6.3,19130,No,3,0
+E2135,Operations,Mid,26,4.7,15870,No,2,0
+E2136,Finance,Junior,37,5.8,7760,No,3,1
+E2137,HR,Mid,36,2.1,16460,No,3,0
+E2138,Operations,Senior,33,5.5,25320,No,2,1
+E2139,Operations,Junior,32,7.4,9980,No,4,0
+E2140,Sales,Mid,35,5.7,17990,No,3,0
+E2141,Customer Support,Manager,28,5.6,38290,Yes,1,1
+E2142,Customer Support,Mid,33,3.0,16860,No,4,0
+E2143,Sales,Mid,26,2.7,16090,No,3,0
+E2144,Engineering,Manager,34,5.6,32270,Yes,3,0
+E2145,Engineering,Manager,39,2.2,32420,No,4,0
+E2146,Sales,Senior,24,1.9,21180,No,1,0
+E2147,Customer Support,Mid,27,0.9,14210,No,3,1
+E2148,Sales,Mid,39,1.8,12400,No,4,0
+E2149,Finance,Senior,29,1.7,23960,No,1,0
+E2150,Engineering,Manager,40,4.3,43160,No,4,0
+E2151,Finance,Junior,25,0.8,8540,No,3,0
+E2152,Engineering,Junior,32,5.7,9570,Yes,2,0
+E2153,Sales,Mid,31,1.8,14030,No,3,0
+E2154,Sales,Manager,41,2.0,32770,Yes,2,0
+E2155,Finance,Manager,34,1.4,36050,No,5,0
+E2156,Customer Support,Manager,21,10.9,35530,Yes,2,1
+E2157,Engineering,Junior,34,4.4,6980,Yes,2,0
+E2158,Customer Support,Junior,29,3.9,8400,Yes,4,1
+E2159,Customer Support,Senior,22,3.6,22490,Yes,4,0
+E2160,Engineering,Mid,33,4.8,15590,No,3,0
+E2161,Operations,Junior,21,4.5,8490,Yes,2,0
+E2162,Sales,Junior,40,5.4,6950,No,5,0
+E2163,Engineering,Junior,22,0.8,8050,No,5,0
+E2164,Customer Support,Junior,31,3.2,7530,Yes,2,0
+E2165,Sales,Mid,40,0.9,13800,Yes,1,1
+E2166,Engineering,Senior,34,3.6,24180,No,3,0
+E2167,Customer Support,Junior,40,1.7,7540,Yes,2,1
+E2168,HR,Junior,31,4.0,9240,No,3,0
+E2169,Finance,Senior,35,7.0,29160,No,2,0
+E2170,Operations,Manager,43,0.6,35310,No,4,0
+E2171,Sales,Junior,24,5.8,8730,Yes,2,1
+E2172,HR,Senior,22,2.7,21680,Yes,5,0
+E2173,Customer Support,Junior,29,3.3,9340,No,4,0
+E2174,Sales,Mid,23,4.5,16780,No,2,0
+E2175,Sales,Senior,24,2.4,25280,No,4,0
+E2176,Sales,Junior,35,2.7,8600,Yes,4,0
+E2177,Engineering,Junior,30,3.2,11550,No,3,0
+E2178,Engineering,Mid,34,0.8,16700,No,5,0
+E2179,Operations,Mid,38,4.5,15110,No,5,0
+E2180,Customer Support,Junior,37,1.9,7020,Yes,3,0
+E2181,HR,Junior,33,3.3,9790,No,4,0
+E2182,Engineering,Junior,38,1.7,9150,No,1,1
+E2183,Sales,Mid,34,7.2,12880,No,2,0
+E2184,Sales,Mid,43,4.1,15570,No,3,1
+E2185,Engineering,Senior,28,3.9,26670,Yes,3,0
+E2186,Customer Support,Mid,24,1.7,19330,No,4,0
+E2187,Finance,Junior,28,3.4,11010,No,4,0
+E2188,Customer Support,Manager,26,5.3,31010,Yes,4,1
+E2189,Operations,Junior,28,2.9,9120,No,4,0
+E2190,Operations,Junior,22,2.2,10510,No,3,0
+E2191,Engineering,Mid,39,2.6,16690,No,3,0
+E2192,Operations,Junior,39,3.3,8580,No,4,0
+E2193,Engineering,Junior,27,3.5,5910,No,3,0
+E2194,Sales,Junior,32,5.3,8650,Yes,5,0
+E2195,Engineering,Manager,34,3.7,33660,No,2,0
+E2196,Engineering,Junior,32,2.5,7730,No,4,1
+E2197,Operations,Senior,52,11.8,26130,No,5,0
+E2198,Sales,Senior,38,6.4,27310,No,5,0
+E2199,Operations,Senior,34,3.0,21880,No,2,0
